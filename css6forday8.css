@@ -1,0 +1,55 @@
+.iy{
+    display:flex;
+    background-color: rgb(205, 57, 81);
+    border-radius: 30px;
+    
+}
+.ty{
+    display:flex;
+    margin-left: 600px;
+}
+.yt{
+    margin: 30px;
+    color: white;
+}
+.tb{
+    margin-left: 30px;
+    
+}
+img{
+    margin-top:5px;
+}
+
+.ui{
+
+    margin-top:120px;
+    text-align: center;
+    margin: 100px;
+    height: 800px;
+    
+    
+}
+body{
+background-image: url(https://media.istockphoto.com/id/1308680206/photo/abstract-pink-coral-gradient-background-empty-space-studio-room-for-display-product-ad-website.jpg?s=612x612&w=0&k=20&c=x7F8nsM4GivrVj2alFdKk6YRjx56vWWD_UZS4cxuHnE=);
+
+ 
+}
+.lo{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    
+}
+.o{
+    margin-top: 30px;
+}
+
+h1{
+    text-rendering: optimizeLegibility;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+color: palevioletred;}
+.au{
+    color: white;
+}
+
